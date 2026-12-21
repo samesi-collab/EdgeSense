@@ -1,0 +1,23 @@
+# Python environment
+*.exe
+*.o
+*.obj
+*.pp
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+sensor_log.csv
+
+# Operating system
+Thumbs.db
+.DS_Store
